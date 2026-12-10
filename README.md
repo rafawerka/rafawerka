@@ -40,13 +40,6 @@
 | [**rafawerka.github.io**](https://github.com/rafawerka/rafawerka.github.io) | Meu blog pessoal, feito na disciplina de WebLab | HTML · CSS |
 | [**WebLab**](https://github.com/rafawerka/WebLab) | Trabalhos da disciplina de WebLab | HTML |
 
-### 📊 Stats
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=rafawerka&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafawerka&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" />
-</div>
-
 <div align="center">
 
 *"Your love makes me strong, your hate makes me unstoppable."*
