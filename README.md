@@ -29,10 +29,6 @@
   <img src="https://img.shields.io/badge/Apache%20Spark-000000?style=flat-square&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/Databricks-000000?style=flat-square&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Solana-000000?style=flat-square&logo=solana&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML-000000?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css&logoColor=white" />
