@@ -7,7 +7,6 @@
 **Computer Science student · University of Passo Fundo**
 
 <a href="https://www.linkedin.com/in/rafa-werka-8b0b5b36b/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://rafawerka.github.io"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 
 </div>
 
@@ -36,7 +35,6 @@
 | Project | Description | Stack |
 |---|---|---|
 | [**atmoswerka**](https://github.com/rafawerka/atmoswerka) | Compliance certificate for agribusiness | Next.js · TypeScript · Solana |
-| [**rafawerka.github.io**](https://github.com/rafawerka/rafawerka.github.io) | Personal blog, built for the WebLab course | HTML · CSS |
 | [**WebLab**](https://github.com/rafawerka/WebLab) | WebLab coursework | HTML |
 
 <div align="center">
