@@ -36,8 +36,3 @@
   <img src="https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css&logoColor=white" />
 </p>
 
-### Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**atmoswerka**](https://github.com/rafawerka/atmoswerka) | Compliance certificate for agribusiness | Next.js · TypeScript · Solana |
