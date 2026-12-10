@@ -2,6 +2,8 @@
 
 <img src="assets/cr7.gif" width="260" alt="CR7" />
 
+*"Talent without working hard is nothing."* — Cristiano Ronaldo
+
 # Rafa Werka
 
 **Computer Science student · University of Passo Fundo**
@@ -41,9 +43,3 @@
 | Project | Description | Stack |
 |---|---|---|
 | [**atmoswerka**](https://github.com/rafawerka/atmoswerka) | Compliance certificate for agribusiness | Next.js · TypeScript · Solana |
-
-<div align="center">
-
-*"Your love makes me strong, your hate makes me unstoppable."*
-
-</div>
